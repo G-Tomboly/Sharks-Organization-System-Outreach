@@ -1,3 +1,6 @@
-// Use um projeto NOVO do Supabase. Somente URL e chave publishable (ou anon).
-// Sem configuração, a demonstração funciona exclusivamente no localhost.
-export const config={url:'',key:''};
+
+export const config = {
+  url: 'https://zzrybnrprywojzwcdvjv.supabase.co',
+  key: 'sb_publishable_EBh3OMpvPxkVA7nbMIy0jA_jIPNv4eX'
+};
+//teste
